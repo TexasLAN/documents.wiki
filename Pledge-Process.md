@@ -36,7 +36,7 @@ The approximate review algorithm is as follows.
 - This is typically used as a time saving measure so that contentious candidates can be considered at length after most decisions have already been made.
 - If the vote is to reject, then the candidate is removed from consideration and will not progress in the pledge process.
 
-According to the Bylaws, only a simple majority of Officers is required to accept or reject an Applicant.
+According to the Bylaws, only a 2/3rd's vote of Officers is required to accept or reject an Applicant.
 However by custom, this process of candidate consideration continues until there is a consensus on each individual Applicant.
 
 The term for an Applicant who has been accepted is Candidate.
@@ -75,6 +75,8 @@ Bid day marks several important events:
 
 ### Pledge Class President
 
+Pledge Class Presidents are pledges that are represetitives of their class to the Board. They are to join in Officer Meetings.
+
 ### Bigs
 
-### Induction
+Bigs are actives that are friends and mentors with LAN and life to their little who is a pledge. 
