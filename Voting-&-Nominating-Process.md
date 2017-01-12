@@ -40,3 +40,6 @@ Below are the requirements in order to be elected in these positions.
 ## Nominating
 
 To be nominated the higher officer must chose you which must be approved by a 2/3rds vote of the Board.
+
+### Requirements
+* Must be an active with LAN.
