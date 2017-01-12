@@ -31,6 +31,7 @@ Below are the requirements in order to be elected in these positions.
 #### President Requirements
 
 * Must be an active with LAN for at least a year.
+* Must not have completed a full term in that position.
 
 #### General Requirements
 
