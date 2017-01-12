@@ -9,7 +9,7 @@ This document exists to serve as a record and reference of the history of ΛΑΝ
 4. Vice-president of Social Affairs: Bri Connelly
 5. Vice-president of New Member services: Masha Alexandrovna
     1. Pledge Trainer(s): Steven Rogers (Spring)
-6. Treasurer: Dan Rutledge
+6. Treasurer: Dan Rutledge (Fall) & David Guererro (Spring)
 7. Secretary: David Wetterau
 
 ##2015-2016
