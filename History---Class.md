@@ -2,16 +2,16 @@
 
 ## Founder
 
-Reid McKenzie
-Robert Lynch
-Claudio Wilson
-Bri Connelly
-Greg Cerna
-Masha Alexandrovna
-David Wetterau
-Dan Rutledge
-Josh Slocum
-Andy Anderson
+* Reid McKenzie
+* Robert Lynch
+* Claudio Wilson
+* Bri Connelly
+* Greg Cerna
+* Masha Alexandrovna
+* David Wetterau
+* Dan Rutledge
+* Josh Slocum
+* Andy Anderson
 
 ## Alpha
 
