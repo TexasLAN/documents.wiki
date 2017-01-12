@@ -22,4 +22,21 @@ This document exists to serve as a record and reference of the ΛΑΝ voting pro
 
 ## Voting
 
+To be elected, you must have a simple majority in the ranked voting system LAN uses.
+
+### Requirements
+
+Below are the requirements in order to be elected in these positions.
+
+#### Special President Requirements
+
+* Must be an active with LAN for at least a year.
+
+#### General Requirements
+
+* Must be an active with LAN.
+* Must not have completed a full term in that position.
+
 ## Nominating
+
+To be nominated the higher officer must chose you and be approved by a 2/3rds vote of the Board.
