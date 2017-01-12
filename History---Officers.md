@@ -22,4 +22,4 @@ This document exists to serve as a record and reference of the history of ΛΑΝ
 6. Vice-president of New Member services: Braden Stotmeiseter (Fall) & Peyton Sarmiento (Spring)
     1. Pledge Trainer(s): 
     2. Capstone Officer: Kat Curtis (Fall)
-7. Treasurer
+7. Treasurer: Thomas Gaubert
