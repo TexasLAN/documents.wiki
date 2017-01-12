@@ -39,4 +39,4 @@ Below are the requirements in order to be elected in these positions.
 
 ## Nominating
 
-To be nominated the higher officer must chose you and be approved by a 2/3rds vote of the Board.
+To be nominated the higher officer must chose you which must be approved by a 2/3rds vote of the Board.
