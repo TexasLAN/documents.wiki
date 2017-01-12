@@ -24,6 +24,10 @@ This document exists to serve as a record and reference of the ΛΑΝ voting pro
 
 To be elected, you must have a simple majority in the ranked voting system LAN uses.
 
+### Ranked Voting
+
+Ranked Voting can be explained in this CGP Grey video: https://www.youtube.com/watch?v=3Y3jE3B8HsE
+
 ### Requirements
 
 Below are the requirements in order to be elected in these positions.
