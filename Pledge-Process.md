@@ -75,7 +75,7 @@ Bid day marks several important events:
 
 ### Pledge Class President
 
-Pledge Class Presidents are pledges that are represetitives of their class to the Board. They are to join in Officer Meetings.
+Pledge Class Presidents are pledges that are representatives of their class to the Board. They are to join in Officer Meetings.
 
 ### Bigs
 
