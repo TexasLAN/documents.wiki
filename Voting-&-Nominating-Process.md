@@ -28,7 +28,7 @@ To be elected, you must have a simple majority in the ranked voting system LAN u
 
 Below are the requirements in order to be elected in these positions.
 
-#### Special President Requirements
+#### President Requirements
 
 * Must be an active with LAN for at least a year.
 
